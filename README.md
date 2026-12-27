@@ -1,11 +1,10 @@
-# AvivaVoz
+# Web de AvivaVoz
 
-Web de presentación de AvivaVoz, una app de accesibilidad Android que convierte la voz en toques en cualquier app para personas con discapacidad motora, baja visión o dificultades del habla.
+La página con la que nos presentamos a personas usuarias y familias, organizaciones y fabricantes de productos de apoyo. No es
+documentación técnica: esa está en [ActionFlow](https://github.com/cosmona/ActionFlow).
 
-## Ver la web
+Es estática: `index.html` y la carpeta `img/`. Para verla, abre `index.html` en un navegador.
 
-Abre `index.html` en un navegador. Es una página estática autocontenida, sin paso de compilación.
+Al cambiarla: frases cortas, sin tecnicismos, y nada que AvivaVoz no haga todavía sin decirlo.
 
-## Estado
-
-Proyecto en construcción por un grupo pequeño. El correo de contacto todavía está pendiente de sustituir en la página.
+El tríptico para imprimir estaba en la primera versión de la página (commit `5c6c561`).
