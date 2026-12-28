@@ -73,6 +73,7 @@ footer div{max-width:1200px;margin:auto;display:grid;gap:8px}footer p{max-width:
 .toc a:hover{border-color:var(--vio)}
 .steps{counter-reset:n;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
 .steps li{counter-increment:n;border:0;border-top:5px solid var(--vio);padding:14px 0 0;font-size:17px}
+.steps svg{display:block;width:100%;max-width:260px;height:auto;background:var(--pale);border-radius:18px;margin-bottom:14px}
 .steps li b::before{content:counter(n) ". "}
 table{width:100%;border-collapse:collapse;font-size:17px}
 th,td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-top:2px solid var(--line)}
